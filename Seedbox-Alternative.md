@@ -1,6 +1,6 @@
 # 🌱 Seedbox Alternative
 
-![Coming Soon](https://placehold.co/1200x600/0891b2/ffffff?text=Use+Case+Guide+-+Coming+Soon&font=montserrat
+![Coming Soon](https://placehold.co/1200x600/0891b2/ffffff?text=Use+Case+Guide+-+Coming+Soon&font=montserrat)
 
 ---
 

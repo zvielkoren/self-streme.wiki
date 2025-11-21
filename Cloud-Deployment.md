@@ -1,6 +1,6 @@
 # ☁️ Cloud Deployment
 
-![Coming Soon](https://placehold.co/1200x600/059669/ffffff?text=Deployment+Guide+-+Coming+Soon&font=montserrat
+![Coming Soon](https://placehold.co/1200x600/059669/ffffff?text=Deployment+Guide+-+Coming+Soon&font=montserrat)
 
 ---
 

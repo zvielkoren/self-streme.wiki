@@ -1,6 +1,6 @@
 # 🔗 Troubleshooting P2P
 
-![Coming Soon](https://placehold.co/1200x600/ea580c/ffffff?text=Troubleshooting+-+Coming+Soon&font=montserrat
+![Coming Soon](https://placehold.co/1200x600/ea580c/ffffff?text=Troubleshooting+-+Coming+Soon&font=montserrat)
 
 ---
 

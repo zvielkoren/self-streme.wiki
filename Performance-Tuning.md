@@ -1,6 +1,6 @@
 # ⚡ Performance Tuning
 
-![Coming Soon](https://placehold.co/1200x600/7c3aed/ffffff?text=Feature+Guide+-+Coming+Soon&font=montserrat
+![Coming Soon](https://placehold.co/1200x600/7c3aed/ffffff?text=Feature+Guide+-+Coming+Soon&font=montserrat)
 
 ---
 

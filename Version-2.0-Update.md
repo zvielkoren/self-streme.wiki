@@ -1,6 +1,6 @@
 # 🎉 Version 2.0 Update
 
-![Coming Soon](https://placehold.co/1200x600/2563eb/ffffff?text=Coming+Soon&font=montserrat
+![Coming Soon](https://placehold.co/1200x600/2563eb/ffffff?text=Coming+Soon&font=montserrat)
 
 ---
 

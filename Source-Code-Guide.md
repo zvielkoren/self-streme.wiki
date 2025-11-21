@@ -1,6 +1,6 @@
 # 💻 Source Code Guide
 
-![Coming Soon](https://placehold.co/1200x600/1e40af/ffffff?text=Developer+Guide+-+Coming+Soon&font=montserrat
+![Coming Soon](https://placehold.co/1200x600/1e40af/ffffff?text=Developer+Guide+-+Coming+Soon&font=montserrat)
 
 ---
 

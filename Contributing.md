@@ -1,6 +1,6 @@
 # 🤝 Contributing
 
-![Coming Soon](https://placehold.co/1200x600/db2777/ffffff?text=Community+-+Coming+Soon&font=montserrat
+![Coming Soon](https://placehold.co/1200x600/db2777/ffffff?text=Community+-+Coming+Soon&font=montserrat)
 
 ---
 
