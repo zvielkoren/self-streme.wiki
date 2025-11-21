@@ -35,7 +35,7 @@ wiki/
 2. **Copy Pages**
    ```bash
    # Clone your wiki repo
-   git clone https://github.com/zviel/self-streme.wiki.git
+   git clone https://github.com/zvielkoren/self-streme.wiki.git
    
    # Copy wiki files
    cp wiki/*.md self-streme.wiki/
@@ -48,7 +48,7 @@ wiki/
    ```
 
 3. **Access Wiki**
-   - Visit: https://github.com/zviel/self-streme/wiki
+   - Visit: https://github.com/zvielkoren/self-streme/wiki
 
 ### Option 2: Local Documentation
 
@@ -125,8 +125,8 @@ Link to other wiki pages:
 
 Link to GitHub docs:
 ```markdown
-[Main Documentation](https://github.com/zviel/self-streme/tree/main/docs)
-[Source Code](https://github.com/zviel/self-streme/tree/main/src)
+[Main Documentation](https://github.com/zvielkoren/self-streme/tree/main/docs)
+[Source Code](https://github.com/zvielkoren/self-streme/tree/main/src)
 ```
 
 ---
@@ -251,7 +251,7 @@ The wiki should complement the main documentation in `docs/`:
 
 Instead of duplicating, link between them:
 ```markdown
-For technical details, see [API Reference](https://github.com/zviel/self-streme/blob/main/docs/API-REFERENCE.md)
+For technical details, see [API Reference](https://github.com/zvielkoren/self-streme/blob/main/docs/API-REFERENCE.md)
 ```
 
 ---
@@ -310,9 +310,9 @@ Wiki contributions welcome:
 - [CHANGELOG.md](../CHANGELOG.md) - Version history
 
 ### External
-- [GitHub Repository](https://github.com/zviel/self-streme)
-- [GitHub Issues](https://github.com/zviel/self-streme/issues)
-- [GitHub Wiki](https://github.com/zviel/self-streme/wiki) (when enabled)
+- [GitHub Repository](https://github.com/zvielkoren/self-streme)
+- [GitHub Issues](https://github.com/zvielkoren/self-streme/issues)
+- [GitHub Wiki](https://github.com/zvielkoren/self-streme/wiki) (when enabled)
 
 ---
 
@@ -370,4 +370,4 @@ Before publishing a new wiki page:
 **Wiki Version:** 1.0  
 **Self-Streme Version:** 2.0
 
-**Questions?** Open an issue on [GitHub](https://github.com/zviel/self-streme/issues)
+**Questions?** Open an issue on [GitHub](https://github.com/zvielkoren/self-streme/issues)

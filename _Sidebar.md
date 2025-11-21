@@ -54,12 +54,12 @@
 - [Contributing](Contributing)
 - [Code of Conduct](Code-of-Conduct)
 - [Contributors](Contributors)
-- [Sponsors](https://github.com/zviel/self-streme/blob/main/SPONSORS.md)
+- [Sponsors](https://github.com/zvielkoren/self-streme/blob/main/SPONSORS.md)
 
 ## 🔗 Links
-- [GitHub Repo](https://github.com/zviel/self-streme)
-- [Issue Tracker](https://github.com/zviel/self-streme/issues)
-- [Documentation](https://github.com/zviel/self-streme/tree/main/docs)
+- [GitHub Repo](https://github.com/zvielkoren/self-streme)
+- [Issue Tracker](https://github.com/zvielkoren/self-streme/issues)
+- [Documentation](https://github.com/zvielkoren/self-streme/tree/main/docs)
 
 ---
 

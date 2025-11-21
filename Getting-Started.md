@@ -80,7 +80,7 @@ npm --version
 
 ```bash
 # Using git
-git clone https://github.com/zviel/self-streme.git
+git clone https://github.com/zvielkoren/self-streme.git
 cd self-streme
 
 # Or download ZIP from GitHub
@@ -178,12 +178,12 @@ sudo usermod -aG docker $USER
 
 **Option A: Pull from registry (when available):**
 ```bash
-docker pull zviel/self-streme:latest
+docker pull zvielkoren/self-streme:latest
 ```
 
 **Option B: Build locally:**
 ```bash
-git clone https://github.com/zviel/self-streme.git
+git clone https://github.com/zvielkoren/self-streme.git
 cd self-streme
 docker build -t self-streme .
 ```
@@ -195,7 +195,7 @@ docker build -t self-streme .
 docker run -d \
   --name self-streme \
   -p 11470:11470 \
-  zviel/self-streme
+  zvielkoren/self-streme
 ```
 
 **With configuration:**
@@ -207,7 +207,7 @@ docker run -d \
   -e ENABLE_INSTANT_STREAMING=true \
   -e ENABLE_PARALLEL_RACE=true \
   -v self-streme-cache:/app/temp \
-  zviel/self-streme
+  zvielkoren/self-streme
 ```
 
 **With Docker Compose:**
@@ -216,7 +216,7 @@ docker run -d \
 version: '3.8'
 services:
   self-streme:
-    image: zviel/self-streme
+    image: zvielkoren/self-streme
     ports:
       - "11470:11470"
     environment:
@@ -255,7 +255,7 @@ Use the automated setup script:
 
 ```bash
 # Download and run
-curl -fsSL https://raw.githubusercontent.com/zviel/self-streme/main/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/zvielkoren/self-streme/main/scripts/install.sh | bash
 
 # Or if you've cloned the repo
 ./scripts/quick-start.sh
@@ -550,7 +550,7 @@ See [Troubleshooting](Troubleshooting) for more.
 - [Troubleshooting](Troubleshooting)
 
 ### Community
-- [GitHub Issues](https://github.com/zviel/self-streme/issues)
+- [GitHub Issues](https://github.com/zvielkoren/self-streme/issues)
 - [Contributing](Contributing)
 
 ---

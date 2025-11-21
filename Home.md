@@ -85,7 +85,7 @@ Self-Streme is a self-hosted streaming platform that allows you to stream torren
 
 2. **Clone and Install**
    ```bash
-   git clone https://github.com/zviel/self-streme.git
+   git clone https://github.com/zvielkoren/self-streme.git
    cd self-streme
    npm install
    ```
@@ -267,12 +267,12 @@ Check:
 
 Want to help improve Self-Streme?
 
-- **Report Bugs:** [GitHub Issues](https://github.com/zviel/self-streme/issues)
-- **Suggest Features:** [Feature Requests](https://github.com/zviel/self-streme/issues)
+- **Report Bugs:** [GitHub Issues](https://github.com/zvielkoren/self-streme/issues)
+- **Suggest Features:** [Feature Requests](https://github.com/zvielkoren/self-streme/issues)
 - **Contribute Code:** [Contribution Guide](Contributing)
 - **Improve Docs:** Edit wiki pages directly
 
-See [CONTRIBUTORS.md](https://github.com/zviel/self-streme/blob/main/CONTRIBUTORS.md) for details.
+See [CONTRIBUTORS.md](https://github.com/zvielkoren/self-streme/blob/main/CONTRIBUTORS.md) for details.
 
 ---
 
@@ -296,7 +296,7 @@ We offer multiple tiers with exclusive benefits:
 - 💎 **Diamond Sponsor** ($100/month) - Enterprise support & direct input
 - 🌟 **Platinum Sponsor** ($250+/month) - 24/7 support & guaranteed features
 
-**[View all benefits and details →](https://github.com/zviel/self-streme/blob/main/SPONSORS.md)**
+**[View all benefits and details →](https://github.com/zvielkoren/self-streme/blob/main/SPONSORS.md)**
 
 Your support helps maintain and improve Self-Streme for everyone!
 
@@ -306,9 +306,9 @@ Your support helps maintain and improve Self-Streme for everyone!
 
 ### Project Stats
 - **Version:** 2.0
-- **Contributors:** See [CONTRIBUTORS.md](https://github.com/zviel/self-streme/blob/main/CONTRIBUTORS.md)
-- **Stars:** [GitHub Stars](https://github.com/zviel/self-streme)
-- **License:** See [LICENSE](https://github.com/zviel/self-streme/blob/main/LICENSE)
+- **Contributors:** See [CONTRIBUTORS.md](https://github.com/zvielkoren/self-streme/blob/main/CONTRIBUTORS.md)
+- **Stars:** [GitHub Stars](https://github.com/zvielkoren/self-streme)
+- **License:** See [LICENSE](https://github.com/zvielkoren/self-streme/blob/main/LICENSE)
 
 ### Feature Stats
 - **Success Rate:** 95-100% (with premium services)
@@ -321,10 +321,10 @@ Your support helps maintain and improve Self-Streme for everyone!
 ## 🔗 External Resources
 
 ### Official Links
-- **GitHub Repository:** https://github.com/zviel/self-streme
-- **Issue Tracker:** https://github.com/zviel/self-streme/issues
-- **Releases:** https://github.com/zviel/self-streme/releases
-- **Documentation:** [docs/](https://github.com/zviel/self-streme/tree/main/docs)
+- **GitHub Repository:** https://github.com/zvielkoren/self-streme
+- **Issue Tracker:** https://github.com/zvielkoren/self-streme/issues
+- **Releases:** https://github.com/zvielkoren/self-streme/releases
+- **Documentation:** [docs/](https://github.com/zvielkoren/self-streme/tree/main/docs)
 
 ### Premium Services
 - **Real-Debrid:** https://real-debrid.com
@@ -415,7 +415,7 @@ Your support helps maintain and improve Self-Streme for everyone!
 
 If you find Self-Streme useful, please star it on GitHub!
 
-[⭐ Star on GitHub](https://github.com/zviel/self-streme)
+[⭐ Star on GitHub](https://github.com/zvielkoren/self-streme)
 
 It helps others discover the project!
 
@@ -423,7 +423,7 @@ It helps others discover the project!
 
 ## 📄 License
 
-Self-Streme is open source software. See [LICENSE](https://github.com/zviel/self-streme/blob/main/LICENSE) for details.
+Self-Streme is open source software. See [LICENSE](https://github.com/zvielkoren/self-streme/blob/main/LICENSE) for details.
 
 ---
 
